@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plan de mejoramiento: asistente chatbot de triaje y respuestas rápidas para Ferretería y Pinturas Bulldog.">
+  <title>Chat Bot Plan · Ferretería y Pinturas Bulldog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="hero" id="inicio">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__badge">Plan de Mejoramiento · Chatbot</div>
+      <h1>Asistente de Triaje y Respuestas Rápidas</h1>
+      <p class="hero__lead">
+        Un bot que resuelve lo repetitivo, recoge datos ordenados y escala al humano lo importante,
+        para <strong>Ferretería y Pinturas Bulldog</strong>.
+      </p>
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num" data-count="4">0</span><span class="stat__label">Menú</span></div>
+        <div class="stat"><span class="stat__num" data-count="8">0</span><span class="stat__label">Semanas</span></div>
+        <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">Flujos</span></div>
+      </div>
+      <div class="hero__actions">
+        <a href="#flujo" class="btn btn--primary">Ver flujo</a>
+        <a href="#cronograma" class="btn btn--ghost">Cronograma</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#inicio">Bulldog · Bot</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-menu" class="nav__menu">
+        <li><a href="#objetivo">Objetivo</a></li>
+        <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#flujo">Flujo</a></li>
+        <li><a href="#cronograma">Cronograma</a></li>
+        <li><a href="#capacidades">Capacidades</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="contenido">
+    <section class="section" id="objetivo">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Idea</span>
+          <h2>¿Qué es el bot inicial?</h2>
+          <p>
+            Un asistente de triaje y respuestas rápidas que resuelve lo repetitivo y pasa al humano lo importante
+            con datos ordenados. No inventa precios exactos si cambian ni depende de disponibilidad en tiempo real sin sistema conectado.
+          </p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon">💬</div>
+            <h3>Saluda</h3>
+            <p>Da horarios y direcciones de los puntos de venta.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🧭</div>
+            <h3>Orienta</h3>
+            <p>Según la línea: ferretería o pinturas.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">📋</div>
+            <h3>Recoge datos</h3>
+            <p>Para cotización o pedidos B2B y conecta con un asesor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="plataforma">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Canal</span>
+          <h2>¿Dónde llegan más preguntas?</h2>
+          <p>WhatsApp o Web / CRM. Se debe revisar qué plataforma usan hoy y recolectar las preguntas más repetitivas (5 a 20 reales).</p>
+        </div>
+        <div class="grid grid--2">
+          <div class="panel">
+            <h3>Preguntas para Santi</h3>
+            <ul>
+              <li>¿Qué es lo que más te preguntan y te quita tiempo responder una y otra vez?</li>
+              <li>¿Qué datos siempre tienes que pedirle a alguien para cotizarle?</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Plataformas WhatsApp</h3>
+            <ul>
+              <li><strong>Manychat / SendPulse:</strong> flujos visuales, respuestas automáticas, captura de datos y derivación a asesor.</li>
+              <li><strong>WATI / SleekFlow:</strong> WhatsApp Business con bandeja compartida para varios asesores.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="flujo">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Conversación</span>
+          <h2>Flujo del bot (menú)</h2>
+          <p>La bienvenida funciona como un menú principal.</p>
+        </div>
+        <div class="chat-demo" id="chat-demo">
+          <div class="chat-demo__header">
+            <div class="chat-demo__avatar">B</div>
+            <div>
+              <strong>Ferretería y Pinturas Bulldog</strong>
+              <span>En línea</span>
+            </div>
+          </div>
+          <div class="chat-demo__body" id="chat-body"></div>
+          <div class="chat-demo__input">
+            <button class="chat-opt" data-msg="1">1</button>
+            <button class="chat-opt" data-msg="2">2</button>
+            <button class="chat-opt" data-msg="3">3</button>
+            <button class="chat-opt" data-msg="4">4</button>
+            <button class="chat-opt chat-opt--reset" data-msg="reset">Reiniciar</button>
+          </div>
+        </div>
+        <div class="flow-steps">
+          <h3>Flujo de cotización (opción 1)</h3>
+          <ol>
+            <li>Bot: “Con gusto te ayudamos con tu cotización. ¿Cuál es tu nombre o empresa?”</li>
+            <li>Bot: “¿Qué productos o línea necesitas (pinturas, herramientas, insumos) y cantidades aproximadas?”</li>
+            <li>Bot: “¿En qué ciudad/zona o punto de venta estás?”</li>
+            <li>Cierre: “¡Listo! Ya registramos tu solicitud. Un asesor te contactará en nuestro horario de atención.”</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="cronograma">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Tiempo</span>
+          <h2>Cronograma (caso real)</h2>
+          <p>Sujeto a cambios: primero inventario de equipos físicos y luego separar horas para el bot.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__week">Semanas 1–2</span>
+              <h3>Soporte + averiguar canal</h3>
+              <p>Soporte/mantenimiento de equipos + averiguar qué plataforma/canal tienen y recolectar preguntas frecuentes reales.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__week">Semanas 3–4</span>
+              <h3>Mantenimiento + MVP del bot</h3>
+              <p>Mantenimiento preventivo + dibujar el flujo del bot y armar el primer prototipo/MVP (mensaje de bienvenida, menú, 2–3 flujos, paso a humano).</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__week">Semanas 5–6</span>
+              <h3>Seguimiento + pruebas</h3>
+              <p>Seguimiento técnico y respaldos + pruebas internas, corrección de fallos y ajustes con el equipo.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__week">Semanas 7–8</span>
+              <h3>Cierre + documentación</h3>
+              <p>Cierre de soporte técnico + pruebas finales del bot, documentación de cómo funciona y cómo actualizarlo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capacidades">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Alcance</span>
+          <h2>Capacidades y límites</h2>
+        </div>
+        <div class="grid grid--2">
+          <div class="panel panel--ok">
+            <h3>El bot puede</h3>
+            <ul>
+              <li>Saludar, dar horarios y direcciones de puntos de venta.</li>
+              <li>Orientar según la línea (ferretería o pinturas).</li>
+              <li>Recoger datos para cotización o pedidos B2B y conectar con un asesor.</li>
+            </ul>
+          </div>
+          <div class="panel panel--warn">
+            <h3>El bot no puede</h3>
+            <ul>
+              <li>Inventarse precios exactos si cambian.</li>
+              <li>Depender de disponibilidad en tiempo real sin sistema conectado.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="note">
+          <strong>Primeros pasos (no iniciar fuerte):</strong> Mensaje de bienvenida · Menú principal · 2 o 3 flujos principales (cotización, líneas/productos, sedes/horarios) · Paso a humano.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Ferretería y Pinturas Bulldog · Plan de Mejoramiento · Chat Bot</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
